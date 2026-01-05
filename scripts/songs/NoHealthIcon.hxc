@@ -1,0 +1,28 @@
+import funkin.modding.module.Module;
+import funkin.play.PlayState;
+import flixel.FlxG;
+class NoHealthIcon extends Module {
+
+	public function new() {
+    super("NoHealthIcon");
+  }
+  function onSongLoaded(event:SongLoadScriptEvent):Void{
+    super.onSongLoaded(event);
+        PlayState.instance.scoreText.scale.set(1.3,1.3);
+        PlayState.instance.iconP2.alpha = 0;
+        PlayState.instance.iconP1.alpha = 0;
+        PlayState.instance.healthBar.y = 20;
+        PlayState.instance.healthBarBG.y = 16;
+        PlayState.instance.scoreText.y = 40;
+
+        PlayState.instance.healthBar.createFilledBar(0xFF333333, 0xFF777777, false);
+
+  }
+    function onUpdate(event:UpdateScriptEvent){
+        super.onUpdate(event);
+
+        
+
+    }
+    
+}

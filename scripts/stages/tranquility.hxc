@@ -1,0 +1,115 @@
+import flixel.FlxG;
+import flixel.FlxObject;
+import funkin.graphics.FunkinSprite;
+import funkin.play.stage.Stage;
+import funkin.play.PlayState;
+import flixel.tweens.FlxTween;
+import funkin.Conductor;
+import funkin.graphics.shaders.DropShadowShader;
+
+
+
+class TranquiltyStage extends Stage
+{
+    var bg:FunkinSprite;
+    var cutscening = false;
+    var shits:Array = [];
+    var camGame;
+    var camFollow:FlxObject;
+    function new(){
+        super("tranquility");
+
+    }
+
+    function onCreate(event:ScriptEvent){
+        super.onCreate(event);
+
+        for(i in [1,2,3,4]){
+            var fbs = new FunkinSprite().loadGraphic(Paths.image("stages/scarlet/" + i));
+            add(fbs);
+            fbs.cameras = [PlayState.instance.camHUD];
+            shits.push(fbs);
+            fbs.alpha = 0;
+        }
+
+
+        camFollow = new FlxObject();
+        camGame = PlayState.instance.camGame;
+        // bg = new FunkinSprite().loadGraphic(Paths.image("stages/scarlet/alleyway-erect"));
+        // bg.x -= 650;
+        // bg.y -= 150;
+        // add(bg);
+
+
+    }
+    function onBeatHit(e:SongTimeScriptEvent){
+        switch(Conductor.instance.currentBeat){
+            default:
+            case 48:
+            	FlxTween.tween(camFollow, {x:camFollow.x + 1, y: camFollow.y - 550}, 0.64);
+                camGame.fade(0xFF000000, 0.58 / 1, false);
+                cutscening = true;
+            case 50:
+                FlxTween.tween(shits[0], {alpha: 1}, 0.7);
+            case 59:
+                FlxTween.tween(shits[0], {alpha: 0}, 0.7);
+            case 62:
+                FlxTween.tween(shits[1], {alpha: 1}, 0.7);
+            case 71:
+                FlxTween.tween(shits[1], {alpha: 0}, 0.7);
+            case 75:
+                FlxTween.tween(shits[2], {alpha: 1}, 0.7);
+            case 83:
+                FlxTween.tween(shits[2], {alpha: 0}, 0.7);
+            case 87:
+                FlxTween.tween(shits[3], {alpha: 1}, 0.7);
+            case 94:
+                FlxTween.tween(shits[3], {alpha: 0}, 0.7);
+            case 96:
+                FlxTween.tween(shits[3], {alpha: 0}, 0.7);
+                cutscening = false;
+                camFollow.y += 550;
+                camGame.fade(0xFF000000, 0.58 / 1, true);
+
+        }
+
+    }
+    function onUpdate(e:UpdateScriptEvent){
+        // PlayState.instance.isBotPlayMode = true;
+        if(cutscening){
+            PlayState.instance.cameraFollowPoint.y = camFollow.y;
+        } else {
+            camFollow.y = PlayState.instance.cameraFollowPoint.y;
+        }
+    }
+    override function addCharacter(character:BaseCharacter, charType:CharacterType):Void
+    {
+        super.addCharacter(character, charType);
+    
+        var name = new DropShadowShader();
+        var obj = character;
+		name.setAdjustColor(-10, 10, 20, 0);
+		name.color = 0xFF660054;
+		name.antialiasAmt = 0;
+		name.attachedSprite = character;
+		name.distance = 30;
+		name.strength = 1;
+        switch(obj.name){
+			case "scarlet":
+				name.angle = 60;
+			case "casual_fever":
+				name.angle = 120;
+			default:
+				name.angle = 90;
+		}
+        name.threshold = 0.1;
+        obj.shader = name;
+        obj.animation.callback = function(anim, frame, index)
+        {
+            name.updateFrameInfo(obj.frame);
+        };
+        obj.shader = name;
+    }
+
+
+}

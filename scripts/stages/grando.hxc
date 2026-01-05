@@ -1,0 +1,31 @@
+import flixel.FlxG;
+import funkin.play.stage.Stage;
+import funkin.play.PlayState;
+// import flixel.math.FlxMath;
+import Math;
+
+
+class GrandoStage extends Stage
+{
+
+    function new(){
+        super("grando");
+
+    }
+    var dadx:Float = 100;
+    function onCreate(event:ScriptEvent){
+        super.onCreate(event);
+    }
+    var _delta:Float = 0;
+    function onUpdate(event:UpdateScriptEvent){
+        super.onUpdate(event);
+        if(PlayState.instance.currentStage.getDad().animation.curAnim.name == "idle"){
+            _delta += event.elapsed * 5;
+        }        
+        if(dadx != null){
+            PlayState.instance.currentStage.getDad().x = dadx + 50 * Math.sin(_delta);
+        }
+    }
+    
+
+}

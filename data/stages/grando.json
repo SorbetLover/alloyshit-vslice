@@ -1,0 +1,114 @@
+{
+  "version": "1.0.2",
+  "name": "Grando",
+  "props": [
+    {
+      "alpha": 1,
+      "angle": 0,
+      "animType": "sparrow",
+      "animations": [      ],
+      "assetPath": "stages/grando/image1",
+      "blend": "",
+      "color": "#FFFFFF",
+      "danceEvery": 0,
+      "flipX": false,
+      "flipY": false,
+      "isPixel": false,
+      "name": "fg",
+      "position": [
+        261,
+        -106
+      ],
+      "scale": 1.5,
+      "scroll": [
+        0.95,
+        1
+      ],
+      "startingAnimation": "",
+      "zIndex": 1
+    },
+    {
+      "alpha": 1,
+      "angle": 0,
+      "animType": "sparrow",
+      "animations": [      ],
+      "assetPath": "stages/grando/image0",
+      "blend": "",
+      "color": "#FFFFFF",
+      "danceEvery": 0,
+      "flipX": false,
+      "flipY": false,
+      "isPixel": false,
+      "name": "bg",
+      "position": [
+        -634,
+        -94
+      ],
+      "scale": 1.5,
+      "scroll": [
+        1,
+        1
+      ],
+      "startingAnimation": "",
+      "zIndex": 2
+    }
+  ],
+  "characters": {
+    "bf": {
+      "alpha": 1,
+      "angle": 0,
+      "cameraOffsets": [
+        -400,
+        -100
+      ],
+      "position": [
+        1348,
+        1025
+      ],
+      "scale": 1,
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 300
+    },
+    "dad": {
+      "alpha": 1,
+      "angle": 0,
+      "cameraOffsets": [
+        160,
+        -50
+      ],
+      "position": [
+        521,
+        1096
+      ],
+      "scale": 1,
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 200
+    },
+    "gf": {
+      "alpha": 0,
+      "angle": 0,
+      "cameraOffsets": [
+        0,
+        240
+      ],
+      "position": [
+        868.5,
+        722
+      ],
+      "scale": 1,
+      "scroll": [
+        1,
+        1
+      ],
+      "zIndex": 1
+    }
+  },
+  "cameraZoom": 0.6,
+  "directory": "shared"
+}

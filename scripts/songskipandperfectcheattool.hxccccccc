@@ -1,0 +1,23 @@
+import funkin.modding.module.Module;
+import funkin.play.PlayState;
+import funkin.play.PlayStatePlaylist;
+import flixel.util.FlxTimer;
+import flixel.FlxG;
+class Shit extends Module {
+
+	public function new() {
+    super("Shit");
+  }
+  function onSongStart(event:ScriptEvent):Void
+  {
+    super.onSongStart(event);
+    for(i in 0...1000){
+      PlayState.instance.applyScore(1, "sick", 0, false);
+    }
+    // PlayState.instance.endSong(true);
+    new FlxTimer().start(0.25, function(merda:FlxTimer){
+    PlayState.instance.endSong(true);
+
+    });
+  }
+}

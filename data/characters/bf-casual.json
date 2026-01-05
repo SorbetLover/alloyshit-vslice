@@ -1,0 +1,196 @@
+{
+	"version": "1.0.0",
+	"renderType": "multisparrow",
+	"offsets": [
+		0,
+		0
+	],
+	"danceEvery": 1,
+	"applyStageMatrix": false,
+	"scale": 1,
+	"name": "Fever Casual",
+	"flipX": true,
+	"cameraOffsets": [
+		0,
+		0
+	],
+	"singTime": 8,
+	"startingAnimation": "idle",
+	"isPixel": false,
+	"assetPath": "characters/fever/casual_fever",
+	"healthIcon": {
+		"isPixel": false,
+		"offsets": [
+			0,
+			0
+		],
+		"scale": 1,
+		"id": "bf-casual",
+		"flipX": true
+	},
+	"atlasSettings": {
+		"swfMode": true,
+		"applyStageMatrix": false,
+		"useRenderTexture": false,
+		"filterQuality": 1,
+		"cacheOnLoad": false
+	},
+	"animations": [
+		{
+			"offsets": [
+				-4,
+				-1
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever idle",
+			"name": "idle",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				30,
+				-2
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever left0",
+			"name": "singLEFT",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-2,
+				-78
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever down0",
+			"name": "singDOWN",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-39,
+				3
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever up0",
+			"name": "singUP",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-35,
+				2
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever right0",
+			"name": "singRIGHT",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				31,
+				0
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever left miss",
+			"name": "singLEFTmiss",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-4,
+				-82
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever down miss",
+			"name": "singDOWNmiss",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-34,
+				-1
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever up miss",
+			"name": "singUPmiss",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-34,
+				0
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever right miss",
+			"name": "singRIGHTmiss",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				27,
+				-5
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever dodge",
+			"name": "dodge",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-15,
+				1
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever hey",
+			"name": "hey",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-15,
+				-3
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "fever fear",
+			"name": "fear",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		}
+	]
+}

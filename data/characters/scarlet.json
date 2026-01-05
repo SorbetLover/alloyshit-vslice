@@ -1,0 +1,212 @@
+{
+	"version": "1.0.0",
+	"renderType": "sparrow",
+	"offsets": [
+		0,
+		0
+	],
+	"danceEvery": 1,
+	"applyStageMatrix": false,
+	"scale": 1,
+	"name": "Scarlet",
+	"cameraOffsets": [
+		0,
+		0
+	],
+	"flipX": false,
+	"singTime": 8,
+	"startingAnimation": "idle",
+	"isPixel": false,
+	"assetPath": "characters/fever/Scarlet",
+	"healthIcon": {
+		"isPixel": false,
+		"offsets": [
+			0,
+			0
+		],
+		"scale": 1,
+		"id": "scarlet",
+		"flipX": false
+	},
+	"atlasSettings": {
+		"swfMode": true,
+		"applyStageMatrix": false,
+		"useRenderTexture": false,
+		"filterQuality": 1,
+		"cacheOnLoad": false
+	},
+	"animations": [
+		{
+			"offsets": [
+				50,
+				10
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "Scar Laugh0",
+			"name": "laugh",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				14,
+				7
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "Scar hey",
+			"name": "hey",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				317,
+				277
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "Scar transform",
+			"name": "transform",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-1,
+				-2
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "Scar Idle0",
+			"name": "idle",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				149,
+				-41
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "Scar left",
+			"name": "singLEFT",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				149,
+				-41
+			],
+			"prefix": "Scar left",
+			"frameIndices": [
+				8,
+				9
+			],
+			"looped": true,
+			"name": "singLEFT-hold",
+			"flipX": false,
+			"animType": "framelabel",
+			"flipY": false,
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				1,
+				-154
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "Scar down",
+			"name": "singDOWN",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				1,
+				-154
+			],
+			"prefix": "Scar down",
+			"frameIndices": [
+				9,
+				10
+			],
+			"looped": true,
+			"name": "singDOWN-hold",
+			"flipX": false,
+			"animType": "framelabel",
+			"flipY": false,
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				30,
+				51
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "Scar up",
+			"name": "singUP",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				-6,
+				50
+			],
+			"prefix": "Scar up",
+			"frameIndices": [
+				30,
+				51
+			],
+			"looped": true,
+			"name": "singUP-hold",
+			"flipX": false,
+			"animType": "framelabel",
+			"flipY": false,
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				52,
+				-93
+			],
+			"flipY": false,
+			"frameRate": 24,
+			"prefix": "Scar right",
+			"name": "singRIGHT",
+			"looped": false,
+			"flipX": false,
+			"animType": "framelabel"
+		},
+		{
+			"offsets": [
+				52,
+				-93
+			],
+			"prefix": "Scar right",
+			"frameIndices": [
+				8,
+				9
+			],
+			"looped": true,
+			"name": "singRIGHT-hold",
+			"flipX": false,
+			"animType": "framelabel",
+			"flipY": false,
+			"frameRate": 24
+		}
+	]
+}
